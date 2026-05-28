@@ -1,117 +1,106 @@
 /*
-Websites:
-
-- https://github.com/pmndrs/gltfjsx (GLTF JSX for 3D Models)
-- https://lucide.dev/icons/ (Lucide Icons)
-- https://github.com/anuraghazra/github-readme-stats (Github Readme Stats)
-- https://skillicons.dev (Skill Icons to show skills)
-- https://github-readme-streak-stats.herokuapp.com (Github Readme Streak Stats)
-
-:root {
-  --background: 27 27 27;
-  --foreground: 225 225 225;
-  --muted: 115 115 115;
-  --accent: 254 254 91; #FEFE5B
-}
-
+Portfolio Data - Eshank Ryshabh
 */
 
 export const projectsData = [
   {
     id: 1,
-    name: "EcoTracker",
-    description: "Track your carbon footprint",
-    date: "2022-08-15",
-    demoLink: "https://ecotracker.example.com",
+    name: "GARUD - AI Rover for Border Security",
+    description:
+      "AI-powered rover with CNN human detection, thermal imaging, GPS tracking, ESP32 streaming, and Streamlit dashboard.",
+    date: "2024-08-15",
+    demoLink: "https://github.com/breweshank",
   },
+
   {
     id: 2,
-    name: "ArtGallery Online",
-    description: "Digital art showcase platform",
-    date: "2022-06-20",
-    demoLink: "https://artgalleryonline.example.com",
+    name: "Land Cover Segmentation India",
+    description:
+      "Satellite image segmentation system using U-Net with ResNet50 encoder trained on LoveDA dataset.",
+    date: "2025-06-10",
+    demoLink: "https://github.com/breweshank",
   },
+
   {
     id: 3,
-    name: "BudgetPlanner",
-    description: "Plan and track expenses",
-    date: "2022-09-10",
-    demoLink: "https://budgetplanner.example.com",
+    name: "Waste-Sorting Robotic Arm",
+    description:
+      "YOLO and TensorFlow Lite based robotic waste sorting system using Raspberry Pi and Arduino.",
+    date: "2025-05-20",
+    demoLink: "https://github.com/breweshank",
   },
+
   {
     id: 4,
-    name: "HealthBeat",
-    description: "Monitor heart rate zones",
-    date: "2022-05-30",
-    demoLink: "https://healthbeat.example.com",
+    name: "Urban Drainage Change Detection",
+    description:
+      "Deep learning based infrastructure anomaly detection using U-Net segmentation.",
+    date: "2025-08-01",
+    demoLink: "https://github.com/breweshank",
   },
+
   {
     id: 5,
-    name: "RecipeFinder",
-    description: "Discover new recipes",
-    date: "2022-07-12",
-    demoLink: "https://recipefinder.example.com",
+    name: "Real-Time Crack Detection and Alert System",
+    description:
+      "FastAPI + ONNX powered disaster risk prediction and crack analysis system.",
+    date: "2026-03-01",
+    demoLink: "https://github.com/breweshank",
   },
+
   {
     id: 6,
-    name: "JourneyLogger",
-    description: "Log your travels",
-    date: "2022-10-01",
-    demoLink: "https://journeylogger.example.com",
-  },
-  {
-    id: 7,
-    name: "StudyBuddy",
-    description: "Collaborative learning platform",
-    date: "2022-04-18",
-    demoLink: "https://studybuddy.example.com",
-  },
-  {
-    id: 8,
-    name: "TechTalk",
-    description: "Tech news aggregator",
-    date: "2022-11-05",
-    demoLink: "https://techtalk.example.com",
-  },
-  {
-    id: 9,
-    name: "FitTrack",
-    description: "Fitness and workout tracker",
-    date: "2022-03-22",
-    demoLink: "https://fittrack.example.com",
-  },
-  {
-    id: 10,
-    name: "MindfulMoments",
-    description: "Meditation and mindfulness app",
-    date: "2022-02-14",
-    demoLink: "https://mindfulmoments.example.com",
+    name: "AI-Based Depression Detection App",
+    description:
+      "Flutter healthcare app using NLP, OpenCV, LLMs, and AI-based mental health analysis.",
+    date: "2025-06-07",
+    demoLink: "https://github.com/breweshank",
   },
 ];
 
 export const BtnList = [
-  { label: "Home", link: "/", icon: "home", newTab: false },
-  { label: "About", link: "/about", icon: "about", newTab: false },
-  { label: "Projects", link: "/projects", icon: "projects", newTab: false },
-  { label: "Contact", link: "/contact", icon: "contact", newTab: false },
+  {
+    label: "Home",
+    link: "/",
+    icon: "home",
+    newTab: false,
+  },
+
+  {
+    label: "About",
+    link: "/about",
+    icon: "about",
+    newTab: false,
+  },
+
+  {
+    label: "Projects",
+    link: "/projects",
+    icon: "projects",
+    newTab: false,
+  },
+
+  {
+    label: "Contact",
+    link: "/contact",
+    icon: "contact",
+    newTab: false,
+  },
+
   {
     label: "Github",
-    link: "https://www.github.com/codebucks27",
+    link: "https://github.com/breweshank",
     icon: "github",
     newTab: true,
   },
+
   {
     label: "LinkedIn",
-    link: "https://www.linkedin.com/in/codebucks",
+    link: "https://www.linkedin.com/in/eshankryshabh",
     icon: "linkedin",
     newTab: true,
   },
-  {
-    label: "X",
-    link: "https://www.x.com/code_bucks",
-    icon: "twitter",
-    newTab: true,
-  },
+
   {
     label: "Resume",
     link: "/resume.pdf",
@@ -119,5 +108,3 @@ export const BtnList = [
     newTab: true,
   },
 ];
-
-

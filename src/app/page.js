@@ -6,7 +6,7 @@ import Wizard from "@/components/models/WizardClient";
 
 export default function Home() {
   return (
-    <main className="flex min-h-screen flex-col items-center justify-between relative">
+    <main className="flex min-h-screen flex-col items-center justify-between relate">
       <Image
         priority
         sizes="100vw"
